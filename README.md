@@ -1,12 +1,12 @@
-# Utkaarsh Saha
+# Hi there 👋, I'm Utkaarsh Saha
 
 **Robotics & Automation Engineer | Research Fellow | Applied AI & Control Systems**
 
-MSc Automation and Robotics (Distinction) — Anglia Ruskin University, UK
+MSc Automation and Robotics (Distinction), Anglia Ruskin University, UK
 
 I work at the intersection of robotics, industrial automation, embedded systems and applied artificial intelligence, with an interest in translating research into practical engineering solutions.
 
-## Current Focus
+## 🔭 Current Focus
 
 - Research fellowship at Anglia Ruskin University.
 - Industrial control systems, PLC programming and PID optimisation.
@@ -14,14 +14,14 @@ I work at the intersection of robotics, industrial automation, embedded systems 
 - Computer vision, sensor fusion and healthcare-oriented AI.
 - Neural cellular automata and generative modelling.
 
-## Education
+## 🎓 Education
 
 | Qualification | Result |
 | --- | --- |
 | MSc Automation and Robotics | Distinction |
 | B.Tech Robotics and Automation | 9.25/10 GPA |
 
-## Selected Engineering Projects
+## 🤖 Selected Engineering Projects
 
 | Project | Description |
 | --- | --- |
@@ -31,20 +31,20 @@ I work at the intersection of robotics, industrial automation, embedded systems 
 | [Neural Cellular Automata](https://github.com/Kishou-Arima/neural-cellular-automata) | Experiments in self-organising neural systems. |
 | [Self-Balancing Robot](https://github.com/Kishou-Arima/Balancing-robot) | Embedded feedback control using Arduino, an IMU and PID control. |
 
-## Research & Publications
+## 📚 Research & Publications
 
-- **Design and Analysis of a 3RRR Robot for Printing Applications** — Springer Nature, 2025. [DOI](https://doi.org/10.1007/978-981-95-1872-2_32)
-- **Conditional Image Generation using ViT and NCA** — research on vision-conditioned neural cellular automata.
-- **Comparative Study of Industrial PID Tuning Strategies Implemented on a Siemens PLC** — MSc dissertation comparing classical, model-based, automatic and manual tuning on simulated industrial processes.
-- **Multi-sensor fall detection** — research combining depth-camera pose estimation and force sensing for healthcare applications.
+- **Design and Analysis of a 3RRR Robot for Printing Applications**, Springer Nature, 2025. [DOI](https://doi.org/10.1007/978-981-95-1872-2_32)
+- **Conditional Image Generation using ViT and NCA**, research on vision-conditioned neural cellular automata.
+- **Comparative Study of Industrial PID Tuning Strategies Implemented on a Siemens PLC**, MSc dissertation comparing classical, model-based, automatic and manual tuning on simulated industrial processes.
+- **Vision–Floor Sensor Fusion for Non-Wearable Indoor Fall Detection Using Skeletal Motion and Distributed Force Sensing** (second author). *Sensors*, MDPI, 2026. [DOI: 10.3390/s26216825](https://doi.org/10.3390/s26216825)
 
-## Research & Industry Experience
+## 💼 Research & Industry Experience
 
-- **Anglia Ruskin University** — Research fellowship, 2026–present.
-- **C-Prio Ltd. / ARISE Internship** — GPU-accelerated digital pathology workflows using OpenSlide, TensorFlow and AWS; reduced per-slide processing time from approximately one hour on CPU to four minutes on GPU in the evaluated workflow.
-- **IIT Delhi** — Engineering internship involving MATLAB and RecurDyn simulation and validation.
+- **Anglia Ruskin University**, Research fellowship, 2026–present.
+- **C-Prio Ltd. / ARISE Internship**, GPU-accelerated digital pathology workflows using OpenSlide, TensorFlow and AWS; reduced per-slide processing time from approximately one hour on CPU to four minutes on GPU in the evaluated workflow.
+- **IIT Delhi**, Engineering internship involving MATLAB and RecurDyn simulation and validation.
 
-## Technical Stack
+## 🛠️ Technical Stack
 
 **Robotics & Industrial Automation**
 
@@ -77,18 +77,14 @@ I work at the intersection of robotics, industrial automation, embedded systems 
 ![Linux](https://img.shields.io/badge/Linux-555555?style=for-the-badge&logo=linux)
 ![Git](https://img.shields.io/badge/Git-555555?style=for-the-badge&logo=git)
 
-## GitHub Stats & Contributions
+## 📊 GitHub Stats & Contributions
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Kishou-Arima&theme=github-dark&hide_border=true)](https://git.io/streak-stats)
 
 ![GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=Kishou-Arima&show_icons=true&theme=radical)
 ![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Kishou-Arima&show_icons=true&theme=radical)
 
-## Beyond Engineering
-
-Digital art, game asset development and PC gaming.
-
-## Contact
+## 📫 Contact
 
 - Discord: `mechtech34`
 - Pronouns: He/Him
